@@ -1,0 +1,2 @@
+"""Local structured device MCP."""
+
