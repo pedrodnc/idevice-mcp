@@ -27,3 +27,7 @@ Set the MCP client's command to the absolute path of the installed `idevice-mcp`
 Use a trusted client and require approval for tool calls. Pairing, recovery and restore operations can change device state. Firmware restoration can erase a device. For diagnostics, allow only the individual read tools you need. Keep operation records, device identifiers and logs local. The runtime stores state under `IDEVICE_MCP_HOME` when configured.
 
 This source release includes the server and its tests. Native binaries, installation records and live device data are excluded.
+
+## License
+
+[MIT](LICENSE) for the code in this repository. It installs `pymobiledevice3`, which is GPL-3.0-or-later and runs as a separate process. Check its terms before bundling the two together.
